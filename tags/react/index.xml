@@ -8,12 +8,12 @@
     <language>en</language>
     <lastBuildDate>Thu, 05 Nov 2026 21:05:00 +0900</lastBuildDate><atom:link href="https://aswinblue.github.io/Blog/tags/react/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>100% AI 에이전트로 완성한 무비용 실시간 대기열 &#39;JullSir(줄서)&#39; 개발 회고: Agent Harnessing과 파이프라인 구축기</title>
-      <link>https://aswinblue.github.io/Blog/post/projects/ai-agent-harnessing-jullsir-queue-system/</link>
+      <title>무비용 실시간 대기열 &#39;JullSir(줄서)&#39; 개발 회고: Cloudflare Pages와 Supabase 기반 큐잉 시스템 엔지니어링</title>
+      <link>https://aswinblue.github.io/Blog/post/projects/zero-cost-realtime-queue-system-jullsir/</link>
       <pubDate>Thu, 05 Nov 2026 21:05:00 +0900</pubDate>
       
-      <guid>https://aswinblue.github.io/Blog/post/projects/ai-agent-harnessing-jullsir-queue-system/</guid>
-      <description>React 18, Supabase Realtime, GitHub Pages 기반 무비용 실시간 큐잉 웹앱 JullSir(줄서)의 라이브 서비스(https://aswinblue.github.io/JullSir) 구축 과정을 AI Agent Harnessing, 요구조건 체계화, 자가 치유 관점에서 분석합니다.</description>
+      <guid>https://aswinblue.github.io/Blog/post/projects/zero-cost-realtime-queue-system-jullsir/</guid>
+      <description>React 18, Supabase Realtime, Cloudflare Pages 기반 무비용 실시간 큐잉 웹앱 JullSir(줄서)의 라이브 서비스(https://3de1cf19.jullsir.pages.dev/) 구축 과정을 시스템 아키텍처, RLS 보안, TDD 및 결함 해결 관점에서 분석합니다.</description>
     </item>
     
     <item>
